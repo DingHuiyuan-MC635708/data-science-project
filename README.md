@@ -1,4 +1,9 @@
-# Visitor Arrivals and Hotel Occupancy in Macao
+# Data Science Projects
+
+- [Semester project: Population ageing and facility provision in Macao](semester-project/)
+- [Practice 09: Visitor arrivals and hotel occupancy in Macao](#visitor-arrivals-and-hotel-occupancy-in-macao)
+
+## Visitor Arrivals and Hotel Occupancy in Macao
 
 An ongoing data science project presented by **Ding Huiyuan**, for CISC7204 Practice 09.
 
