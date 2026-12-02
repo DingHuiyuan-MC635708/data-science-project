@@ -2,6 +2,7 @@
 
 - [Semester project: Population ageing and facility provision in Macao](semester-project/)
 - [Practice 09: Visitor arrivals and hotel occupancy in Macao](#visitor-arrivals-and-hotel-occupancy-in-macao)
+- [Selected coursework: Multiple testing and London housing](coursework/)
 
 ## Visitor Arrivals and Hotel Occupancy in Macao
 
